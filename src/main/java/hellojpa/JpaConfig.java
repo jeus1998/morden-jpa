@@ -17,6 +17,9 @@ public class JpaConfig {
 		configuration.property("hibernate.format_sql", "true");
 		configuration.property("hibernate.use_sql_comments", "true");
 
+		// 엔티티 등록
+		configuration.managedClass(Member.class);
+
 		return configuration;
 	}
 }
